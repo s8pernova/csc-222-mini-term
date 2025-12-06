@@ -45,14 +45,20 @@ public class ExampleRoom {
 		*/
 
 		// Q2 - Automatic maze runner (single path)
-		Robot robot = new Robot(maze2, 0, 0);
-		// Robot robot = new Robot(maze3, 0, 0);
-		// TODO: Write algorithm here
-		
 
+		// Robot robot = new Robot(maze2, 0, 0);
+		// MazeSolver.findBestPath(robot, maze2);
+		
+		// Robot robot = new Robot(maze3, 0, 0);
+		// MazeSolver.findBestPath(robot, maze3);
+		
 		// Q3 - General maze solver (multiple paths)
+		
 		// Robot robot = new Robot(maze4, 0, 0);
-		// Robot robot = new Robot(maze5, 0, 0);
-		// TODO: Implement wall-following here
+		// MazeSolver.findBestPath(robot, maze4);
+
+		Robot robot = new Robot(maze5, 0, 0);
+		MazeSolver.findBestPath(robot, maze5);
+
 	}
 }

@@ -1,7 +1,7 @@
 import java.util.*;
 
 public class MazeSolver {
-    // takes in robot object, which includes the maze, and solves the maze with the most efficient path
+    // Takes in robot object, which includes the maze, and solves the maze with the most efficient path
     public static void findBestPath(Robot robot, String maze) {
         // Parse maze
         boolean[][] grid = parseMaze(maze);
@@ -59,6 +59,7 @@ public class MazeSolver {
         return grid;
     }
 
+    // Finds the exit of the maze, assuming its at the bottom right
     private static Point findExit(boolean[][] grid) {
         int width = grid.length;
         int height = grid[0].length;
