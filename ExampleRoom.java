@@ -1,50 +1,55 @@
-
 public class ExampleRoom {
 	public static void main(String[] args) {
-		//Robot robot= new Robot(5, 5); // 5x5 room, in top-left
-		//Robot robot = new Robot("xxxxx\nxx xx\nx  xxx\nxxxxx", 0, 0); // messy shape
-		/*
-		int x = 3;
-		robot.go('E');
-		if (robot.check('N')) {
-			robot.go('N');
-		}
-		robot.go('W');
-		robot.say(x + " rooms");	
-		robot.go('W');
-		*/
 
-      /* 
-		//Q1 - maze1  romote control the robot, we solve the maze for robot
-		Robot robot = new Robot("xxx \n  x \n  xx", 0, 0); 
-		*/
+		String maze1 = "xxx \n"
+		             + "  x \n"
+		             + "  xx";
 
-		//Q2   path is uniq, robot needs to solve the maze
-		//Robot robot = new Robot("xxxxx\n    x\nxxx x\nx xxx\nx    \nxxxxx", 0, 0);
-		//loop till robot is at the exit      while(!(robot.get_x()==5 && xx))
-		// at everyroom, check for all 4 directions 
-		//if a room is open, and it is not where we came from
-		//then we go into it, and update the came from info
+		String maze2 = "xxxxx\n"
+		             + "    x\n"
+		             + " xxxx\n"
+		             + " x   \n"
+		             + " xxxx";
 
+		String maze3 = "xxxxx\n"
+		             + "    x\n"
+		             + "xxx x\n"
+		             + "x xxx\n"
+		             + "x    \n"
+		             + "xxxxx";
 
-		//Q3   geneal alg. 
-		//huging the left (or right wall)
-		//robot has a direction, based upon this direction, you check other rooms
-		//if robot is facing east,
-		//then check N -> E -> S ->W 
-		//if robot is facing south,
-		//then check E -> S -> W ->N 
-		//...
+		String maze4 = "xxxx  \n"
+		             + "xx xxx\n"
+		             + "x  x  \n"
+		             + "x xxxx";
 
-		Robot robot = new Robot("xx xx  xxx\n"
-                +        "xx x    x \n"
-                +        "x   xxxxx \n"
-                +        "xx xx x xx\n"
-                +        " xxxx x x \n"
-                +        "     xxx x\n"
-                +        "xxxxx x xx\n"
-                +        "xxxxxxxxxx\n"
-                +        "xx    x   \n"
-                +        "x xxxxxxxx\n", 0, 0);
+		String maze5 = "xx xx  xxx\n"
+		             + "xx x    x \n"
+		             + "x   xxxxx \n"
+		             + "xx xx x xx\n"
+		             + " xxxx x x \n"
+		             + "     xxx x\n"
+		             + "xxxxx x xx\n"
+		             + "xxxxxxxxxx\n"
+		             + "xx    x   \n"
+		             + "x xxxxxxxx";
+
+		// Q1 - Manual maze runner
+		Robot robot = new Robot(maze1, 0, 0);
+		robot.go("E");
+		robot.go("E");
+		robot.go("S");
+		robot.go("S");
+		robot.go("E");
+
+		// Q2 - Automatic maze runner (single path)
+		// Robot robot = new Robot(maze2, 0, 0);
+		// Robot robot = new Robot(maze3, 0, 0);
+		// TODO: Write algorithm here
+
+		// Q3 - General maze solver (multiple paths)
+		// Robot robot = new Robot(maze4, 0, 0);
+		// Robot robot = new Robot(maze5, 0, 0);
+		// TODO: Implement wall-following here
 	}
 }

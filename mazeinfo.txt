@@ -1,7 +1,6 @@
 maze1
 Robot robot = new Robot("xxx \n  x \n  xx", 0, 0); 
 
-
 maze2
 Robot robot = new Robot("xxxxx\n    x\n xxxx\n x   \n xxxx", 0, 0);
 
