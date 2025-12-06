@@ -35,17 +35,20 @@ public class ExampleRoom {
 		             + "x xxxxxxxx";
 
 		// Q1 - Manual maze runner
+		/*
 		Robot robot = new Robot(maze1, 0, 0);
 		robot.go("E");
 		robot.go("E");
 		robot.go("S");
 		robot.go("S");
 		robot.go("E");
+		*/
 
 		// Q2 - Automatic maze runner (single path)
-		// Robot robot = new Robot(maze2, 0, 0);
+		Robot robot = new Robot(maze2, 0, 0);
 		// Robot robot = new Robot(maze3, 0, 0);
 		// TODO: Write algorithm here
+		
 
 		// Q3 - General maze solver (multiple paths)
 		// Robot robot = new Robot(maze4, 0, 0);
