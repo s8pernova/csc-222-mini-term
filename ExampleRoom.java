@@ -59,6 +59,5 @@ public class ExampleRoom {
 
 		Robot robot = new Robot(maze5, 0, 0);
 		MazeSolver.findBestPath(robot, maze5);
-
 	}
 }
